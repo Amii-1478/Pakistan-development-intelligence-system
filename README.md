@@ -1,6 +1,5 @@
 # Pakistan-development-intelligence-system
 
-
 ### Turning Pakistan's Development Data into Meaningful Insights
 
 ## 📌 Project Overview
